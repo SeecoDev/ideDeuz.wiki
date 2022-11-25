@@ -16,10 +16,12 @@ Los compiladores son proceso que son complejos ya que estos tienen varias fases 
 
 ## ANTLR
 Para la creación del compilador se utilizo el antlr4 o Another Tool for Language Recognition que básicamente es una librería que es utilizada para la lectura, ejecución, procesamiento o traducción de archivos binarios o algún texto estructurado. Este también puede generar automáticamente un árbol de sintaxis basado en la entrado y mostrarlo visualmente.
+
 ![image](https://user-images.githubusercontent.com/65974286/204049376-049ac442-4377-4215-8b86-e753941550a9.png)
 
 
 ## JASMIN
 Jasmin es una librería ensambladora para la maquina virtual de java. lo que hace esta librería es que toma como entrada un código que contiene descripciones que son adaptadas a texto de archivos de clase java y esto lo convierte en archivo de objeto binario apropiado. mas concisamente un ensamblador de código de bytes java.
+
 ![image](https://user-images.githubusercontent.com/65974286/204049430-6e6a1874-b183-4347-9ebb-fc593ad24205.png)
 
